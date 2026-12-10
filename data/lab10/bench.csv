@@ -1,0 +1,5 @@
+operation,n,list_sec,fast_struct_sec,speedup
+queue_pop (list vs deque),10000,0.005878,0.000315,18.7x
+queue_pop (list vs deque),100000,0.717969,0.003182,225.6x
+prepend (list vs ll),10000,0.022457,0.002174,10.3x
+prepend (list vs ll),100000,2.24019,0.024895,90.0x

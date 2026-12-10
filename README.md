@@ -11,3 +11,5 @@
 ## [лабороторная 6](src/lab06/README.md)
 ## [лабороторная 7](src/lab07/README.md)
 ## [лабороторная 8](src/lab08/README.md)
+## [лабороторная 9](src/lab09/README.md)
+## [лабороторная 10](src/lab10/README.md)
